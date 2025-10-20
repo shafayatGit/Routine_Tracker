@@ -1,9 +1,10 @@
 import Image from "next/image";
+import RoutineTracker from "../../Components/RoutineTracker";
 
 export default function Home() {
   return (
     <div>
-      <h1>Welcome to Next.js!</h1>
+      <RoutineTracker />
     </div>
   );
 }
